@@ -1,3 +1,7 @@
+* [Build](wiki/build)
+* [Differences](wiki/differences)
+
+
 The PDF.js wiki contains relevant pages about setting up PDF.js, contributing to the PDF.js project and other project-related information. To get started, please read the [README](https://github.com/mozilla/pdf.js/blob/master/README.md) file and consult the pages below:
 
 + Frequently asked questions: [FAQ](wiki/Frequently-Asked-Questions)
