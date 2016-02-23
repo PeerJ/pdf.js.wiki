@@ -6,5 +6,5 @@ npm install
 node make viewer
 
 cd build/gh-pages
-git push -f
+git push -f # push to REPO defined in make.js
 ```
